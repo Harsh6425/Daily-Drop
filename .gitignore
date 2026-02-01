@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.env
+.env.local
+voiceover_audio.wav
+voiceover_audio.mp3
+node_modules

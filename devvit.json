@@ -1,0 +1,20 @@
+{
+  "$schema": "https://developers.reddit.com/schema/devvit.json",
+  "name": "daily-drop",
+  "version": "0.0.1",
+  "description": "Daily physics puzzle game - place ramps, springs, and fans to guide a ball to the goal!",
+  "permissions": {
+    "redis": true,
+    "http": true
+  },
+  "post": {
+    "height": "tall",
+    "render": "webview"
+  },
+  "menuItems": [
+    {
+      "label": "Create Daily Drop Puzzle",
+      "location": "subreddit"
+    }
+  ]
+}
